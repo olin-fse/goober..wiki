@@ -21,7 +21,7 @@ Goober. is an online events organization service for small local communities. Go
 - [ ] Users can chat
 - [ ] Users can search for nearby venues
 
-##System Architecture
+## System Architecture
 
 Database: MongoDB
 Backend: Node.js
