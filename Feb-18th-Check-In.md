@@ -26,6 +26,7 @@
  - I get too focused on feature developing and have not been writing new tests.
  - I need to implement auth & users. Should I use Auth0? Will this make my life easier?
  - How do you unmount/destroy a React component from DOM when deleting it from db?
+ - Working alone really does feel like Full Stack Engineering, but it is definitely taking some time
 
 ## MVP Progress (40%, roughly)
  - [x] Can Create pick-up games
