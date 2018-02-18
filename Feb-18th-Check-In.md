@@ -7,6 +7,7 @@
 ## Things I've added this week
  - Frontend
    * Add React-Router settings (took me a while to get it structured)
+      - Found [here](https://github.com/olin-fse/goober./tree/seungin/test_setup/frontend/src/js). Is this the right way to set this up?
    * Implement React components including Goo, Goos, GooForm
    * Setup notification toasts using react-toastify
    * Began using react-materialize for styling
