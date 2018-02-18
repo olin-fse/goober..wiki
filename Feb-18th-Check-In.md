@@ -1,7 +1,8 @@
 ## Current Status
  ![](https://github.com/olin-fse/goober./blob/documentation/images/goos1.png)
  ![](https://github.com/olin-fse/goober./blob/documentation/images/goos2.png)
-![](https://github.com/olin-fse/goober./blob/documentation/images/goos2.png)
+ ![](https://github.com/olin-fse/goober./blob/documentation/images/goos3.png)
+ ![](https://github.com/olin-fse/goober./blob/documentation/images/goos4.png)
 
 ## Things I've added this week
  - Frontend
