@@ -1,5 +1,5 @@
 ## Current Status
- - 
+ 
 
 ## Things I've added this week
  - Frontend
@@ -16,13 +16,13 @@
  - Frontend
    * I haven't written any tests yet, looking into snapshot testing suggested [here](https://facebook.github.io/jest/docs/en/tutorial-react.html)
  - Backend
-   * I haven't added anything new from the previous check-in. But here is the link to my tests.
+   * I haven't added anything new from the previous check-in. But [here](https://github.com/olin-fse/goober./tree/seungin/test_setup/__tests__)  is the link to my tests.
       
 ## Issues & Blockers
  - Date Objects: How to store date and time info and handle it effectively?
  - I get too focused on feature developing and have not been writing new tests.
  - I need to implement auth & users. Should I use Auth0? Will this make my life easier?
- - How do you unmount/destroy a React component fromDOM when deleting it from db?
+ - How do you unmount/destroy a React component from DOM when deleting it from db?
 
 ## MVP Progress (40%, roughly)
  - [x] Can Create pick-up games
