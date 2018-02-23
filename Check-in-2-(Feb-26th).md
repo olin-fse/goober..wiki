@@ -10,7 +10,7 @@
    * Add API endpoints tests under app.test.js
        * GET, DELETE /goo/:gooid
        * GET, POST /goos
-   * Add Tests for all db calls
+   * Add Tests for all DB calls
 
 ## Issues & Blockers
  - 
