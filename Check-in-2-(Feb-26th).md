@@ -13,6 +13,7 @@
    * Add API endpoints tests under [app.test.js](https://github.com/olin-fse/goober./blob/dev/__tests__/app.test.js)
        * GET, DELETE /goo/:gooid
        * GET, POST /goos
+   * Correct some of the API response code(404) to pass all the endpoint tests
    * Add Tests for some DB calls [db.test.js](https://github.com/olin-fse/goober./blob/dev/__tests__/db.test.js) (not all, planned to do this weekend but UOCD screwed me)
 
 ## Issues & Blockers
