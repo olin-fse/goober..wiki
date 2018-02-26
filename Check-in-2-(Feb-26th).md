@@ -18,6 +18,7 @@
 ## Issues & Blockers
  - I want mongoose.connect to throw errors(for instance, when given a wrong mongo URI) to and be able to catch that with jest's `expect(function).toThrowError()`, but I' haven't been able to after spending a lot of time on this.
  - Haven't used mocks and stubs yet, but I wrote 11 tests. Should I be concerned?
+ - Not much progress on the features (implementing users and meeting the MVP goals feature-wise)
 
 ## MVP Progress (40%, roughly)
  - [x] Can Create pick-up games
