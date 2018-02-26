@@ -10,10 +10,10 @@
 
  - Backend
    * Add beforeEach and afterEach for test suites
-   * Add API endpoints tests under app.test.js
+   * Add API endpoints tests under [app.test.js](https://github.com/olin-fse/goober./blob/dev/__tests__/app.test.js)
        * GET, DELETE /goo/:gooid
        * GET, POST /goos
-   * Add Tests for some DB calls (not all, planned to do this weekend but UOCD screwed me)
+   * Add Tests for some DB calls [db.test.js](https://github.com/olin-fse/goober./blob/dev/__tests__/db.test.js) (not all, planned to do this weekend but UOCD screwed me)
 
 ## Issues & Blockers
  - I want mongoose.connect to throw errors(for instance, when given a wrong mongo URI) to and be able to catch that with jest's `expect(function).toThrowError()`, but I' haven't been able to after spending a lot of time on this.
