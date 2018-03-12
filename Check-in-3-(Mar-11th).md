@@ -5,7 +5,7 @@
 
 ## Things I've added
  - Frontend
-   * Add e2e tests for home, newGoo, navbar components, found 
+   * Add e2e tests for home, newGoo, navbar components, found [here](https://github.com/olin-fse/goober./blob/dev/frontend/test/e2e/app.spec.js)
    * Add login, logout link on the navbar
    * Add Travis CI config(headless chrome) for e2e tests
 
