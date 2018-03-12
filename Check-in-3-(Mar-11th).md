@@ -3,14 +3,21 @@
 ![]()
 ![]()
 
-## Things I've added this week
+## Things I've added
  - Frontend
-   * 
-   * 
+   * Add e2e tests for home, newGoo, navbar components, found 
+   * Add login, logout link on the navbar
+   * Add Travis CI config(headless chrome) for e2e tests
+
  - Backend
-   * 
+   * Add Auth using passport and passport-facebook. Automatically saves user into db.
+      * Add auth routes
+      * Add passport directory
+      * Haven't written tests yet :(
+   * Ad Travis CI config for unit, integration tests
+
 ## Issues & Blockers
- - 
+ - I added just one feature, auth&user, and I have a TON of new tests to write, and a TON of fix for the existing tests, especially the endpoint tests that require `isAuthenticated`.
 
 ## Features MVP Progress (80%, roughly)
  - [x] Can Create pick-up games
