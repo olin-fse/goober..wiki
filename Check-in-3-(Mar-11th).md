@@ -1,7 +1,7 @@
 ## Current Status
 
-![]()
-![]()
+![UI](https://github.com/olin-fse/goober./blob/documentation/images/milestone2-1.png)
+![Travis](https://github.com/olin-fse/goober./blob/documentation/images/milestone2-2.png)
 
 ## Things I've added
  - Frontend
