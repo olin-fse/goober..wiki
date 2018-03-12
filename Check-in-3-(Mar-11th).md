@@ -12,9 +12,11 @@
  - Backend
    * Add Auth using passport and passport-facebook. Automatically saves user into db.
       * Add auth routes
+      * Add User model, schema
       * Add passport directory
       * Haven't written tests yet :(
-   * Ad Travis CI config for unit, integration tests
+   * Add db_config.js
+   * Add Travis CI config for unit, integration tests
 
 ## Issues & Blockers
  - I added just one feature, auth&user, and I have a TON of new tests to write, and a TON of fix for the existing tests, especially the endpoint tests that require `isAuthenticated`.
