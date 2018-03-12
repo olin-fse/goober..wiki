@@ -29,7 +29,7 @@
 - [x] Documentation to set up and run your project: how to get dependencies, are there extra commands that need to be run, are there necessary environment variables? All documentation should be stored in your README.
 - [x] Complete whatever feature of your MVP that you're currently working on, so that you have at least one end-to-end feature ready to be tested.
 
-## To-DOs for Milestone 2
+## To-DOs for Milestone 2 (7/7 complete)
 
 - [x] A develop branch that you push to from now on.
 - [x] A command that will run all backend tests
