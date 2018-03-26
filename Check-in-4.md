@@ -1,9 +1,13 @@
 ## Current Status
 
 ## Things I've added
- - DEPLOYEED!
+ - Deployed
+   * Configure GCP (computer engine, firewall, etc)
+   * Configure DNS,found [here](goober.olin.build)
+   * Configure Nginx for port 8080
+   * Configure https with Certbot
  - Frontend
-   *
+   * Update all vendor imports to HTTPS links
 
  - Backend
    * Add PROD profile for db_config.js
