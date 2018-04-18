@@ -51,4 +51,7 @@
 - [x] Sign up for GCP account at console.cloud.google.com.
 - [x] Set up the GCP CLI gcloud on your machine: Mac, Ubuntu.
 - [x] Configure the PROD profile for your application, which will be active when you run your app live. Steps below:
-
+## To-Dos for Milestone 3 (3/3 complete)
+ - [x] App deployed to GCP 
+ - [x] At least one feature (size doesn't matter) implemented and pushed to production
+ - [x] Travis building valid docker images and pushing to Docker Hub on every push to master branch
